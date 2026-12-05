@@ -27,6 +27,8 @@ document.addEventListener("DOMContentLoaded",function(){
     if(!f.checkValidity()){f.reportValidity();return;}
     var cap=f.querySelector("textarea[name=h-captcha-response]");
     if(cap&&!cap.value){st.textContent="Please complete the captcha.";return;}
+    var showBooking=function(){f.classList.add("hidden");var b=document.getElementById("booking-step");document.getElementById("booking-link").href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ36lNGA3jNT5nMT8M47EmMyhmWgfvPTn8PNUqpClPtqv2JYCBNedjV8tQzKrgPUtwYvlcUQgmM2";b.classList.remove("hidden");b.focus();};
+    if(f.access_key.value.indexOf("YOUR_")===0){showBooking();return;}
     st.textContent="Sending...";
     fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}})
       .then(function(r){return r.json();})
