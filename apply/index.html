@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Discovery Call | Quantum Energy Work</title>
+<meta name="description" content="Request a 15-minute discovery call with Shekeb Ayoubi. Share what you'd like to clear and choose a time that works for you.">
+
+<link rel="canonical" href="https://www.quantumenergywork.com/apply/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Book a Discovery Call | Quantum Energy Work">
+<meta property="og:description" content="Request a 15-minute discovery call with Shekeb Ayoubi. Share what you'd like to clear and choose a time that works for you.">
+<meta property="og:url" content="https://www.quantumenergywork.com/apply/">
+<meta property="og:image" content="https://www.quantumenergywork.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script src="https://web3forms.com/client/script.js" async defer></script>
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+  var p=new URLSearchParams(location.search).get("session");
+  if(p){var s=document.getElementById("session");if(s.querySelector('option[value="'+p+'"]'))s.value=p;}
+  var f=document.getElementById("apply-form"),st=document.getElementById("form-status");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(!f.checkValidity()){f.reportValidity();return;}
+    var cap=f.querySelector("textarea[name=h-captcha-response]");
+    if(cap&&!cap.value){st.textContent="Please complete the captcha.";return;}
+    st.textContent="Sending...";
+    fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}})
+      .then(function(r){return r.json();})
+      .then(function(d){
+        if(d.success){
+          f.classList.add("hidden");
+          var b=document.getElementById("booking-step");
+          document.getElementById("booking-link").href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ36lNGA3jNT5nMT8M47EmMyhmWgfvPTn8PNUqpClPtqv2JYCBNedjV8tQzKrgPUtwYvlcUQgmM2";
+          b.classList.remove("hidden");b.focus();
+        }else{st.textContent="Something went wrong: "+(d.message||"please try again or email QuantumEnergyWork888@gmail.com.");}
+      })
+      .catch(function(){st.textContent="Couldn't send. Please try again or email QuantumEnergyWork888@gmail.com.";});
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/">Quantum Energy Work</a>
+<nav class="nav" aria-label="Main"><a href="/">Home</a><a href="/about/">About</a><a href="/sessions/">Sessions</a><a class="btn btn-primary" href="/apply/">Book a discovery call</a></nav>
+</div></header>
+<main id="main">
+
+<section class="page-head"><div class="wrap narrow"><p class="eyebrow">Discovery call</p><h1>Tell me what you'd like to clear</h1><p class="lead">A few questions help me prepare and make sure this work is right for you. After you send this, you'll choose a time for a 15-minute discovery call.</p></div></section>
+<section class="section"><div class="wrap narrow">
+<form id="apply-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+<input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+<input type="hidden" name="subject" value="New discovery call request - Quantum Energy Work">
+<input type="hidden" name="from_name" value="quantumenergywork.com">
+<input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="session">What are you most interested in?</label>
+<select id="session" name="session"><option value="not-sure">Not sure yet</option><option value="spirit-therapy-plus">Spirit Therapy Plus</option><option value="ancestral-clearing">Ancestral Clearing</option><option value="other">Something else</option></select></div>
+<div class="field"><label for="message">What would you like to clear or change?</label><textarea id="message" name="message" rows="5" required></textarea></div>
+<div class="field"><label for="source">How did you hear about me? (optional)</label><input id="source" name="source"></div>
+<div class="field check"><input id="consent" name="consent" type="checkbox" value="yes" required><label for="consent" style="font-weight:400">I'm 18 or older and understand energy work is complementary and not a substitute for medical, psychological or legal care.</label></div>
+<div class="h-captcha" data-captcha="true"></div>
+<p style="margin-top:18px"><button class="btn btn-primary" type="submit">Send and choose a time</button></p>
+<p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+</form>
+<div id="booking-step" class="card hidden" tabindex="-1">
+<h2>Thank you. Now pick a time.</h2>
+<p>Your note is on its way to me. Choose a time for your 15-minute discovery call below. You'll get a calendar invite with a Google Meet link.</p>
+<p><a class="btn btn-primary" id="booking-link" href="#" target="_blank" rel="noopener">Choose a time</a></p>
+</div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p>Energy work is complementary and is not a substitute for medical, psychological or legal care. &copy; 2026 Quantum Energy Work &middot; <a href="mailto:QuantumEnergyWork888@gmail.com">QuantumEnergyWork888@gmail.com</a></p>
+<nav aria-label="Footer"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/refund-policy/">Refund policy</a><a href="/accessibility/">Accessibility</a><a href="https://www.instagram.com/QuantumEnergyWork" rel="noopener">Instagram</a><a href="https://www.youtube.com/channel/UCZmE69gXvosBX-LFrn-trPQ" rel="noopener">YouTube</a></nav>
+</div></footer>
+</body>
+</html>
